@@ -97,8 +97,23 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="pt-10 border-t border-white/5 text-center text-gray-500 text-xs">
-          © {new Date().getFullYear()} Ресторан Фантази. Сите права се задржани.
+        {/* Ажуриран долен дел */}
+        <div className="pt-10 border-t border-white/5 text-center text-gray-500 text-xs flex flex-col sm:flex-row justify-between items-center gap-4">
+          <p>
+            © {new Date().getFullYear()} Ресторан Фантази. Сите права се
+            задржани.
+          </p>
+          <div className="text-[10px] font-bold uppercase tracking-widest text-gray-600">
+            Developed by{" "}
+            <a
+              href="https://www.instagram.com/orescode.dev/" // Тука стави ја твојата вистинска страница ако ја имаш
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gold hover:text-white transition-colors duration-300"
+            >
+              OresCode
+            </a>
+          </div>
         </div>
       </div>
     </footer>
