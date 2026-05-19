@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ChefHat } from "lucide-react";
 
 export default function Hero() {
@@ -7,9 +8,13 @@ export default function Hero() {
       className="relative h-screen flex items-center justify-center overflow-hidden"
     >
       <div className="absolute inset-0 z-0">
-        <div
-          className="absolute inset-0 bg-[url('https://scontent.fskp4-1.fna.fbcdn.net/v/t39.30808-6/480602100_1090738692859428_4360449299552769209_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=2a1932&_nc_ohc=1fxGBq4p5H0Q7kNvwEc_16_&_nc_oc=Adrqo1Cqypy-_O0l_2dt1Qb6kZUIYTFVupXVWNwfqDT5VvOFqgEyPGUfxnuy2kYUICM&_nc_zt=23&_nc_ht=scontent.fskp4-1.fna&_nc_gid=dFFksmhk05A6exBFYFciUA&_nc_ss=7b2a8&oh=00_Af4AGDd4eyVtTQ9QCpB2GNk1oFRu7gh9FEDliT9xV2GdqA&oe=69FE3C1D')] bg-cover bg-center opacity-40 scale-105"
-          aria-hidden="true"
+        <Image
+          src="/images/gallery/gallery-5.png" // Локалниот патека до сликата
+          alt="Ентериер на Ресторан Фантази"
+          fill // Го пополнува родителскиот div
+          className="object-cover object-center opacity-40 scale-105" // Ефекти на сликата
+          quality={100} // Највисок квалитет за позадина
+          priority // Му кажува на Next.js да ја вчита оваа слика веднаш
         />
         <div className="absolute inset-0 bg-linear-to-b from-dark-bg via-transparent to-dark-bg" />
       </div>
